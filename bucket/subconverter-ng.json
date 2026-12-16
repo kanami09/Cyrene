@@ -1,5 +1,5 @@
 {
-    "version": "0.17.0",
+    "version": "0.18.0",
     "description": "支持 Clash.Meta、sing-box、Surge 等格式的订阅转换工具，提供命令行和 Web 界面。",
     "homepage": "https://github.com/Jungley8/subconverter-ng",
     "license": "GPL-3.0-or-later",
@@ -11,12 +11,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Jungley8/subconverter-ng/releases/download/v0.17.0/subconverter-ng_0.17.0_windows_amd64.zip",
-            "hash": "7a25046a34cd6c8c2d1bb4cffc7b518ddbeaf76adc155455278a0c406d076bdf"
+            "url": "https://github.com/Jungley8/subconverter-ng/releases/download/v0.18.0/subconverter-ng_0.18.0_windows_amd64.zip",
+            "hash": "ce7e5d3b1a8ff27b626555c7238e558a6d5daa4f3b8a048e02645c7c8202821d"
         },
         "arm64": {
-            "url": "https://github.com/Jungley8/subconverter-ng/releases/download/v0.17.0/subconverter-ng_0.17.0_windows_arm64.zip",
-            "hash": "fdc297cdbec9e4c51e0d2bb11c913dd3dd8d25301dea656e3db96a7a661d8f5c"
+            "url": "https://github.com/Jungley8/subconverter-ng/releases/download/v0.18.0/subconverter-ng_0.18.0_windows_arm64.zip",
+            "hash": "ddd87c8300e10aa1f3ab0545bc4593bb58d83bc90fa80ec5231b25e8899c6308"
         }
     },
     "pre_install": [
