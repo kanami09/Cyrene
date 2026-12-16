@@ -1,5 +1,5 @@
 {
-    "version": "6.2.0",
+    "version": "6.2.1",
     "description": "Gitea Actions 的官方 Runner。",
     "homepage": "https://gitea.com/gitea/runner",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gitea.com/gitea/runner/releases/download/v6.2.0/gitea-runner-6.2.0-windows-amd64.exe#/gitea-runner.exe",
-            "hash": "12c353cd3ecd312679af5ecaab75b6757c43995df909655882e96631bb2a8489"
+            "url": "https://gitea.com/gitea/runner/releases/download/v6.2.1/gitea-runner-6.2.1-windows-amd64.exe#/gitea-runner.exe",
+            "hash": "2a733d13c892166fc1e339d6f23ef68ba09bc47dddc65795d53e1ff96ffba15e"
         }
     },
     "bin": "gitea-runner.exe",
