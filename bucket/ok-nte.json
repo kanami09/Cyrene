@@ -1,5 +1,5 @@
 {
-    "version": "1.6.3",
+    "version": "1.6.4",
     "description": "《异环》开源自动化工具，支持后台运行、日常任务、自动战斗和 MIDI 弹琴。",
     "homepage": "https://github.com/BnanZ0/ok-nte",
     "license": "GPL-3.0-only",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BnanZ0/ok-nte/releases/download/v1.6.3/ok-nte-win-x86_64-v1.6.3-body.zip",
-            "hash": "74f954fab99fe6fc3f94105a31c0728a2c3b30b5124dca9b44860d84e6749c7e"
+            "url": "https://github.com/BnanZ0/ok-nte/releases/download/v1.6.4/ok-nte-win-x86_64-v1.6.4-body.zip",
+            "hash": "a66fbb1da38cef0d995f119686a3b27d90d9e4ec1604f32080a0671139250583"
         }
     },
     "pre_install": [
