@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.23",
+    "version": "2026.12.25",
     "description": "《崩坏：星穹铁道》开源自动化助手，支持日常任务、账号管理、抽卡记录和云游戏。",
     "homepage": "https://github.com/moesnow/March7thAssistant",
     "license": "GPL-3.0-only",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/moesnow/March7thAssistant/releases/download/v2026.12.23/March7thAssistant_full.7z",
-            "hash": "751b48e834474a2cbad68f1707344dd73c21887d44c68dfbdb92efbf32cf533b",
+            "url": "https://github.com/moesnow/March7thAssistant/releases/download/v2026.12.25/March7thAssistant_full.7z",
+            "hash": "b8f9bf2299f76056221475050d88cf3f2e1853c5b3daa60f3119aab7cdd69171",
             "extract_dir": "March7thAssistant_full"
         }
     },
