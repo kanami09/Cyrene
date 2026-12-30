@@ -1,5 +1,5 @@
 {
-    "version": "1.11.13",
+    "version": "1.11.14",
     "description": "现代化的跨平台本地弹幕视频播放器，支持多格式字幕、多音轨切换、新番查看，可挂载 Emby/Jellyfin 媒体库。",
     "homepage": "https://github.com/AimesSoft/NipaPlay-Reload",
     "license": "MIT",
@@ -8,9 +8,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay_1.11.13_Windows_x64.zip",
-            "hash": "43ea2863086e9a081b04227d5fa6b18d45cdc45c0da469ac0071716eefbfb4e9",
-            "extract_dir": "NipaPlay_1.11.13_Windows_x64"
+            "url": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.14/NipaPlay_1.11.14_Windows_x64.zip",
+            "hash": "638dce96e23723e7446b8ac05d574f127fe7fd81a206ab7084a5c916df7e7326",
+            "extract_dir": "NipaPlay_1.11.14_Windows_x64"
         }
     },
     "post_install": [
